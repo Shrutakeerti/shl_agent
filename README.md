@@ -1,4 +1,4 @@
-# SHL Assessment Recommender Agent
+# SHL Recommender Agent
 
 A conversational agent that turns a vague hiring need ("I'm hiring a mid-level Java developer") into a grounded shortlist of SHL Individual Test Solutions — through dialogue, not keyword search.
 
